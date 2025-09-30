@@ -1,2 +1,2 @@
-# Propbuddy-app
-Free property listing app for India (buyers &amp; sellers)
+# Property App
+Full-stack property app starter.

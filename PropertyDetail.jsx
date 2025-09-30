@@ -1,0 +1,1 @@
+import React from 'react'; const PropertyDetail = () => <div>Property Detail</div>; export default PropertyDetail;

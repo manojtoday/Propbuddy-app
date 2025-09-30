@@ -1,0 +1,1 @@
+import React from 'react'; const PropertyCard = ({property}) => <div>{property.title}</div>; export default PropertyCard;

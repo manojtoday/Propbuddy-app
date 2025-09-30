@@ -1,0 +1,1 @@
+import React from 'react'; const App = () => <div>Frontend running</div>; export default App;
